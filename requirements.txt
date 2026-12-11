@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.11
+astropy>=6.0
+astroquery>=0.4.7
+requests>=2.31
+pyarrow>=14
+matplotlib>=3.8
